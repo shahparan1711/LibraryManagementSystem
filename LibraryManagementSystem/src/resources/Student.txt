@@ -1,0 +1,4 @@
+abc,abc,abc,abc,abc,2
+afrin,12345,afrin,afrin@gmail.com,24-56287-1,0
+abcd,11111,apoaiejf,skdjfasoei,654864,0
+an@12,1234,anindya,anin@gmail.com,2456,0
